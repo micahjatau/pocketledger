@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&family=Spline+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #1f1a14;
+  background-color: #f7f1ea;
+  font-family: 'Spline Sans', sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(47, 111, 109, 0.1), transparent 55%),
+    radial-gradient(circle at 15% 18%, rgba(238, 140, 101, 0.14), transparent 45%),
+    #f9f5ee;
+  color: #1f1a14;
+}
+
+#root {
+  min-height: 100vh;
+}
